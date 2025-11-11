@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><link rel="stylesheet" href="../css/sproduct.css">
+</head>
+<body>
+   <div class="container3">
+
+      <div class="navbar">
+          <div class="logo">
+              <img src="../images/logo1.webp" alt="" height="68vh" width="80%">
+          </div>
+          <div class="nav">
+              <ul>
+                  <a href="../index.html">
+                      <li>Home</li>
+                  </a>
+                  <a href="../pages/about.html">
+                      <li>About</li>
+                  </a>
+                  <a href="../pages/blog.html">
+                      <li>Blog</li>
+                  </a>
+                  <a href="../pages/product.html">
+                      <li>Product</li>
+                  </a>
+                  <a href="../pages/research.html">
+                      <li>Research</li>
+                  </a>
+              </ul>
+          </div>
+      </div>
+</section>
+<section id="prodetails" class="section-p1">
+   <div class="single-pro-image">
+      <img src="../images/chopard.webp" width="100%" id="MainImg" alt="">
+   </div>
+   <div class="single-pro-details">
+      <h1>Chopard</h1>
+      <h4>Price: $14,800</h4>
+      <button class="normal" id="addToCartButton">Add To Cart</button>
+<div id="notification" class="notification" style="display: none;">Thank you, your product is added to cart!</div>
+      <h4>Product Details</h4>
+      <span>
+        Chopard is a prestigious Swiss luxury watch and jewelry brand, founded in 1860 by Louis-Ulysse Chopard in Sonvilier, Switzerland. Renowned for its exquisite craftsmanship and innovative designs, Chopard has established itself as a leader in the luxury market, particularly known for its high-quality timepieces and stunning jewelry collections.    </span>
+   </div>
+   <script>
+    document.getElementById('addToCartButton').addEventListener('click', function() {
+        var notification = document.getElementById('notification');
+        notification.style.display = 'block';
+        notification.style.opacity = '1'; 
+        setTimeout(function() {
+            notification.style.opacity = '0'; 
+            setTimeout(function() {
+                notification.style.display = 'none'; 
+            }, 500); 
+        }, 3000);
+    });
+</script>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><link rel="stylesheet" href="../css/sproduct.css">
+</head>
+<body>
+  <div class="container3">
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="../images/logo1.webp" alt="" height="68vh" width="80%">
+        </div>
+        <div class="nav">
+            <ul>
+                <a href="../index.html">
+                    <li>Home</li>
+                </a>
+                <a href="../pages/about.html">
+                    <li>About</li>
+                </a>
+                <a href="../pages/blog.html">
+                    <li>Blog</li>
+                </a>
+                <a href="../pages/product.html">
+                    <li>Product</li>
+                </a>
+                <a href="../pages/research.html">
+                    <li>Research</li>
+                </a>
+            </ul>
+        </div>
+    </div>
+  </section>
+    <section id="prodetails" class="section-p1">
+        <div class="single-pro-image">
+           <img src="../images/phillips.jpg" width="100%" id="MainImg" alt="">
+        </div>
+        <div class="single-pro-details">
+            <h1>Patek Philippes</h1>
+            <h4>Price: $120,000</h4>
+            <button class="normal" id="addToCartButton">Add To Cart</button>
+            <div id="notification" class="notification" style="display: none;">Thank you, your product is added to cart!</div>
+            <h4>Product Details:</h4>
+            <span>
+				Patek Philippe is a prestigious Swiss watch manufacturer, established in 1839, known for its exceptional craftsmanship, innovative designs, and timeless elegance. The brand is recognized as one of the foremost makers of luxury timepieces, producing fewer than 60,000 watches annually to maintain exclusivity and high-quality standards.    </span>
+        </div>
+        <script>
+            document.getElementById('addToCartButton').addEventListener('click', function() {
+                var notification = document.getElementById('notification');
+                notification.style.display = 'block';
+                notification.style.opacity = '1'; 
+                setTimeout(function() {
+                    notification.style.opacity = '0'; 
+                    setTimeout(function() {
+                        notification.style.display = 'none'; 
+                    }, 500); 
+                }, 3000);
+            });
+        </script>
+     </section>
+     <section id="product1" class="section-p1">
+       <div class="container">
+       <div class="pro">
+           <img src="../images/Longines.jpeg"style width="120%" alt=""> 
+           <div class="des">
+            <span><b>Longines</b></span>
+            <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$9,999</span></span></h5>
+          <a href="sproduct11.html"><h5><span style="font-size: 80%;"><span style="color: black;">(20% OFF)</span></h5>
+      <img src="../images/container.jpg" style="padding-right: 40px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       <div class="pro">
+           <img src="../images/IWC_Pilots-Watch-at-DMR.webp" alt=""> 
+           <div class="des">
+            <span><b>IWC Pilot</b></span>
+            <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$5,200</span></span></h5>
+        <a href="sproduct13.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+      <img src="../images/rado.jpg" style="padding-right: 40px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       <div class="pro">
+           <a href="/sproduct6.html"><img src="../images/richard.jpg" alt=""></a> 
+             <div class="des">
+                <span><b>Richard</b></span>
+                <h5>Price: <span style="text-decoration: line-through;"><span style="color: red;">$2,500</span></span></h5>
+                <a href="sproduct.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+        <img src="../images/richards.webp" style="padding-right: 40px; width: 60px;">
+              </a>      		
+           </div>
+         </div>
+       <div class="pro">
+           <img src="../images/Apple-Watch-Series-10.webp" alt=""> 
+           <div class="des">
+            <span><b>Apple Watch</b></span>
+            <h5>Price: <span style="text-decoration: line-through;"><span style="color: red;">$3,350</span></span></h5>
+              <a href="sproduct6.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+      <img src="../images/most-expensive-richard-mille-watches-main-1600x900.webp" style="padding-right: 30px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       </div>
+   </section>
+</body>
+</html>

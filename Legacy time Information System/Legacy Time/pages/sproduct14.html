@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><link rel="stylesheet" href="../css/sproduct.css">
+</head>
+<body>
+   <div class="container3">
+
+      <div class="navbar">
+          <div class="logo">
+              <img src="../images/logo1.webp" alt="" height="68vh" width="80%">
+          </div>
+          <div class="nav">
+              <ul>
+                  <a href="../index.html">
+                      <li>Home</li>
+                  </a>
+                  <a href="../pages/about.html">
+                      <li>About</li>
+                  </a>
+                  <a href="../pages/blog.html">
+                      <li>Blog</li>
+                  </a>
+                  <a href="../pages/product.html">
+                      <li>Product</li>
+                  </a>
+                  <a href="../pages/research.html">
+                      <li>Research</li>
+                  </a>
+              </ul>
+          </div>
+      </div>
+</section>
+<section id="prodetails" class="section-p1">
+   <div class="single-pro-image">
+      <img src="../images/bulgari-octo-finissimo-tourbillon-marble-designboom-500-2.jpg" width="100%" id="MainImg" alt="">
+   </div>
+   <div class="single-pro-details">
+    <h1>Bvlgari</h1>
+    <h4>Original Price: <span style="text-decoration: line-through;"><span style="color: red;">$7,900</span></span><span style="font-size: 80%;">    (25% OFF)</span> <br>Discount Amount: <span style="color: green;"><span style="font-size: 130%;">$5,925</span></h4>
+      <button class="normal" id="addToCartButton">Add To Cart</button>
+<div id="notification" class="notification" style="display: none;">Thank you, your product is added to cart!</div>
+      <h4>Product Details:</h4>
+      <span>
+        Bvlgari, stylized as BVLGARI, is an esteemed Italian luxury brand founded in 1884 by Sotirio Voulgaris, a Greek silversmith. The brand is renowned for its exquisite jewelry, watches, fragrances, accessories, and leather goods. Headquartered in Rome, Bvlgari has established itself as a significant player in the luxury market and is part of the LVMH Group since its acquisition in 2011. </div>
+   <script>
+    document.getElementById('addToCartButton').addEventListener('click', function() {
+        var notification = document.getElementById('notification');
+        notification.style.display = 'block';
+        notification.style.opacity = '1'; 
+        setTimeout(function() {
+            notification.style.opacity = '0'; 
+            setTimeout(function() {
+                notification.style.display = 'none'; 
+            }, 500); 
+        }, 3000);
+    });
+</script>
+</section>
+
+</body>
+</html>

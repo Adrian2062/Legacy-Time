@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/navfooter.css">
+
+    <style>
+
+
+
+/* code for main content */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Spartan', sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    line-height: 2px;    
+}
+h2 {
+    font-size: 46px;
+    line-height: 54px;
+}
+h4 {
+    font-size: 15px;
+    line-height: 2px;
+}
+h6 {
+    font-weight: 700;
+    font-size: 12px;
+}
+p {
+    font-size: 16px;
+    margin: 15px 0 20px 0;
+}
+.section-p1 {
+    padding: 40px 50px;
+}
+.section-m1 {
+    margin: 10px 0;
+}
+body {
+    width: 100%;
+}
+
+/* Page header styling */
+#page-header {
+    background-image: url("11.png");
+    width: 100%;
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 14px;
+}
+
+/* Header and Navbar styling */
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: rgb(124, 124, 124);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.06);
+}
+
+#navbar {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+#navbar li {
+    display: inline;
+	margin-left: 40px;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#navbar a:hover {
+    color: rgb(0, 0, 0);
+}
+
+/* Product section styling */
+#product1 {
+    position: relative;
+}
+
+#product1 .pro {
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid gray;
+    border-radius: 25px;
+    cursor: pointer;
+    margin:  0;
+    transition: 0.5s ease;
+    position: relative;
+}
+
+#product1 .pro:hover {
+    box-shadow: 0px 0px 10px 5px rgb(57, 57, 57);
+}
+
+#product1 .pro img {
+    max-width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+    height: 70%;
+}
+
+#product1 .container {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+/* Single product styling */
+#prodetails {
+    display: flex;
+    margin-top: 20px;
+}
+
+#prodetails .single-pro-image {
+    width: 40%;
+    margin-right: 50px;
+}
+
+#prodetails .single-pro-details {
+    width: 50%;
+    padding-top: 30px;
+}
+
+#prodetails .single-pro-details h4 {
+    padding: 40px 0 20px 0;
+}
+
+#prodetails .single-pro-details h2 {
+    padding: 20px;
+}
+
+#prodetails .single-pro-details input {
+    width: 50px;
+    height: 47px;
+    padding-left: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+#prodetails .single-pro-details button {
+    background: #255d22;
+    color: #fff;
+    cursor: pointer;
+}
+
+#prodetails .single-pro-details span {
+    line-height: 25px;
+}
+
+
+
+
+.HI{
+    height: 40vh;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.466);
+   
+
+}
+table{
+    width: 200px;
+    text-align: left;
+}
+table ,th,tr,td{
+    border: 6px solid black;
+    border-collapse: collapse;
+    padding: 0.5rem 1rem;
+}
+table{
+    color:black;
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="container3">
+
+        <div class="navbar">
+            <div class="logo">
+                <img src="../images/logo1.webp" alt="" height="68vh" width="80%">
+            </div>
+            <div class="nav">
+                <ul>
+                    <a href="../index.html">
+                        <li>Home</li>
+                    </a>
+                    <a href="../pages/about.html">
+                        <li>About</li>
+                    </a>
+                    <a href="../pages/blog.html">
+                        <li>Blog</li>
+                    </a>
+                    <a href="../pages/product.html">
+                        <li>Product</li>
+                    </a>
+                    <a href="../pages/research.html">
+                        <li>Research</li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- main content -->
+
+
+    <section id="product1" class="section-p1">
+        <div class="container">
+            <div class="pro">
+                <img src="../images/richard.jpg" style width="200%" alt=""> 
+                <div class="des">
+                    <span><b>Richard</b></span>
+                    <h5>Price: <span style="text-decoration: line-through;"><span style="color: red;">$2,500</span></span></h5>
+                    <a href="sproduct.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+           <img src="../images/richards.webp" style="padding-right: 30px; width: 50px;">
+                 </a>      		
+              </div>
+            </div>
+            <div class="pro">
+                <img src="../images/Rolex_Prices_Falling.webp"style width="120%"alt=""> 
+                <div class="des">
+                  <span><b>Rolex</b></span>
+                    <!-- <h5>Matic</h5> -->
+                    <h5>Price: $5,550</h5> 
+                    <h5>Few available </h5>
+                    <a href="sproduct3.html">
+           <img src="../images/2.jpg" style="padding-right: 30px; width: 60px;">
+                 </a>      		
+              </div>
+            </div>
+            <div class="pro">
+                <img src="../images/breitling-history.jpg" alt=""> 
+                <div class="des">
+                    <span><b>Breitling</b></span>
+                    <!-- <h5>Maggi</h5> -->
+                    <h5>Price:<span style="text-decoration: line-through;"><span style="color: red;">$13,500</span></span></h5>
+                    <a href="sproduct4.html"><h5><span style="font-size: 80%;"><span style="color: black;">(35% OFF)</span></h5>
+           <img src="../images/062060cc-6d53-5881-b3c2-2bd33248719f.jpg" style="padding-right: 30px; width: 60px;">
+                 </a>      		
+              </div>
+            </div>
+            <div class="pro">
+                <img src="../images/phillips.jpg"style width="120%" alt=""> 
+                <div class="des">
+                    <span><b>Philippe</b></span>
+                    <h5>Price:$120,000</h5>
+                    <h5>Few available </h5>
+                    <a href="sproduct5.html">
+           <img src="../images/Golden-Ellipse-ed.webp" style="padding-right: 30px; width: 60px;">
+                 </a>      		
+              </div>
+            </div>
+            </div>
+        </section>
+ 
+ 
+ 
+     </section>
+     
+     <section id="product1" class="section-p1">
+       <div class="container">
+       <div class="pro">
+           <img src="../images/breguet-mens.jpg" style="width: 110%;"alt=""> 
+           <div class="des">
+               <span><b>Breguet</b></span>
+               <h5>Price: <span style="text-decoration: line-through;"><span style="color: red;">$1,350</span></span></h5>
+               <a href="sproduct2.html"><h5><span style="font-size: 80%;"><span style="color: black;">(25% OFF)</span></h5>
+      <img src="../images/slides5.webp" style="padding-right: 30px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       <div class="pro">
+           <img src="../images/Apple-Watch-Series-10.webp" alt=""> 
+           <div class="des">
+             <span><b>Apple Watch</b></span>
+             <h5>Price: <span style="text-decoration: line-through;"><span style="color: red;">$3,350</span></span></h5>
+               <a href="sproduct6.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+      <img src="../images/smartwatches.jpg" style="padding-right: 30px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       <div class="pro">
+           <a href="/sproduct4.html"><img src="../images/Audemars-Piguet-Royal-Oak-Offshore-Selfwinding-Chronograph-26238TI.webp" style="width: 120%;"alt=""></a> 
+             <div class="des">
+            <span><b>Audemars Piguet</b></span>
+               <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$150,000</span></span></h5>
+                 <a href="/sproduct7.html"><h5><span style="font-size: 80%;"><span style="color: black;">(10% OFF)</span></h5>
+                 <img src="../images/5.jpg" style="padding-right: 30px; width: 60px;">
+              </a>      		
+           </div>
+         </div>
+       <div class="pro">
+           <img src="../images/omega.jpg" style="width: 120%;"alt=""> 
+           <div class="des">
+            <span><b>Omega Speedmaster</b></span>
+                 <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$5250</span></span></h5>
+               <a href="sproduct8.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+      <img src="../images/omega3.jpeg" style="padding-right: 40px; width: 60px;">
+            </a>      		
+         </div>
+       </div>
+       </div>
+   </section>
+  <section id="product1" class="section-p1">
+    <div class="container">
+    <div class="pro">
+        <img src="../images/chopard.webp"style width="120%" alt=""> 
+        <div class="des">
+         <span><b>Chopard</b></span>
+              <h5>Price:  $14,800</h5>
+              <h5>Few available</h5>
+              <h5>Fixed Price</h5>
+            <a href="sproduct9.html">
+   <img src="../images/rado.jpg" style="padding-right: 40px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/Longines.jpeg" alt=""> 
+        <div class="des">
+         <span><b>Longines</b></span>
+              <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$9,999</span></span></h5>
+            <a href="sproduct10.html"><h5><span style="font-size: 80%;"><span style="color: black;">(20% OFF)</span></h5>
+   <img src="../images/radooo.jpg" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/Hublot-122.jpg" alt=""> 
+        <div class="des">
+         <span><b>Hublot</b></span>
+         <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$25,200</span></span></h5>
+            <a href="sproduct11.html"><h5><span style="font-size: 80%;"><span style="color: black;">(45% OFF)</span></h5>
+   <img src="../images/richardddd.webp" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/casio.avif" style="width: 120%;"> 
+        <div class="des">
+         <span><b>Casio</b></span>
+         <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$2,500</span></span></h5>
+           
+            <a href="sproduct12.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+   <img src="../images/llllll.jpg" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    </div>
+ </section>
+  <section id="product1" class="section-p1">
+    <div class="container">
+    <div class="pro">
+        <img src="../images/cartier.webp"style width="120%" alt=""> 
+        <div class="des">
+         <span><b>Cartier</b></span>
+                <h5>Price:  $1,500</h5>
+                <h5> Fixed Price </h5>
+                <h5> Few available </h5>
+            <a href="sproduct12.html">
+   <img src="../images/cartier.webp" style="padding-right: 40px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/IWC_Pilots-Watch-at-DMR.webp" alt=""> 
+        <div class="des">
+         <span><b>IWC Pilot</b></span>
+                <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$5,200</span></span></h5>
+            <a href="sproduct13.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+   <img src="../images/1316-295-7_FP.png" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/bulgari-octo-finissimo-tourbillon-marble-designboom-500-2.jpg" style="width: 120%;"alt=""> 
+        <div class="des">
+         <span><b>Bvlgari</b></span>
+              <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$7,900</span></span></h5>
+            <a href="sproduct14.html"><h5><span style="font-size: 80%;"><span style="color: black;">(25% OFF)</span></h5>
+   <img src="../images/20JM2310-Edit-1-1024x682.webp" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    <div class="pro">
+        <img src="../images/vacheron.webp"style width="100%" alt=""> 
+        <div class="des">
+         <span><b>Vacheron</b></span>
+              <h5>Price: <span style="text-decoration: line-through;"><span style="color: rgb(255, 0, 0);">$14,500</span></span></h5>
+            <a href="sproduct15.html"><h5><span style="font-size: 80%;"><span style="color: black;">(50% OFF)</span></h5>
+   <img src="../images/66dbe739b243846adc80e8b6_How Rolex Enhances Customer Experience (CX) with Bespoke Customer Care.webp" style="padding-right: 30px; width: 60px;">
+         </a>      		
+      </div>
+    </div>
+    </div>
+ </section>
+ <div class="HI">
+     <table>
+         <tr>
+             <th>Name</th>
+             <th>Original Price</th>
+             <th>Discount Price</th>
+             <th>Colour</th>
+             <th>Manufactured in</th>
+         </tr>
+         <tr>
+ <td>Rolex</td>
+ <td>$5,500</td>
+ <td>Fixed</td>
+ <td>Silver </td>
+ <td>Switzerland </td>
+ 
+         </tr>
+         <tr>
+             <td>Casio</td>
+             <td>$2,500</td>
+             <td>$1,250</td>
+             <td>Blue</td>
+             <td>USA</td>
+         </tr>
+         <tr>
+             <td>Audemars Piguet</td>
+             <td>$150,000</td>
+             <td>$135,000</td>
+             <td>Silver</td>
+             <td>America </td>
+         </tr>
+         <tr>
+             <td>Richard Mille</td>
+             <td>$2,500</td>
+             <td>$1,250</td>
+             <td>Green</td>
+             <td>Japan</td>
+         </tr>
+         
+     </table>
+ </div>
+
+
+
+
+
+    <!-- footer -->
+    <footer>
+
+        <div class="row">
+            <div class="col">
+                <img src="../images/logo1.webp" class="logo" alt="">
+                <p>
+                    <br> Legacy Time is the <br><br>
+
+                    <br> <br> Retailer company for <br><br><br><br>
+                    all branded watches <br><br>
+
+                    <br> <br>of luxury watches <br><br>
+
+                    <br><br>around the globe
+
+                </p>
+            </div>
+
+            <div class="col">
+                <h3>Brands</h3><br><br>
+                <p>Rolex</p><br><br>
+                <p>Richard Mille</p><br><br>
+                <p>Casio</p><br><br>
+                <p>Rado</p><br><br>
+                <p>Louis Vuitton</p>
+
+
+
+
+
+            </div>
+
+            <div class="col">
+                <h3>Links</h3>
+                <ul><br><br><br>
+
+                    <a href="../index/index.html">
+                        <p>
+                            <li>Home</li><br><br>
+                        </p>
+                    </a>
+                    <a href="../pages/about.html">
+                        <p>
+                            <li>About</li><br><br>
+                        </p>
+                    </a>
+                    <a href="../pages/blog.html">
+                        <p>
+                            <li>Blog</li><br><br>
+                        </p>
+                    </a>
+                    <a href="../pages/product.html">
+                        <p>
+                            <li>Product</li><br><br>
+                        </p>
+                    </a>
+                    <a href="../research.html">
+                        <p>
+                            <li>Research</li>
+                    </a>
+                </ul>
+
+
+            </div>
+            <div class="col">
+                <h3>Contact Us</h3> <br><br><br>
+                <p>+071 765987 , 9857373456 </p> <br><br>
+                <p>legacytime789@gmail.com </p><br><br>
+                <a href="../pages/contact.html">
+                    <p>Contact Form</p><br><br>kamal Pokhari, kathmandu
+                </a><br><br>
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+
+
+        <br><br><br><br><br><br>
+        <div class="fot">
+            <h4>@ 2025 Legacy Watch Company. All Rights Reserved</h4>
+
+        </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
